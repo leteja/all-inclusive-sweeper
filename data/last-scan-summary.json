@@ -1,18 +1,18 @@
 {
-  "scannedAt": "2026-12-01T08:03:30.028Z",
+  "scannedAt": "2026-12-02T14:42:14.343Z",
   "hotelsScanned": 5,
   "sourcesScanned": [
     "TEZ Tour",
     "JoinUP",
     "Itaka"
   ],
-  "totalFound": 56,
+  "totalFound": 12,
   "hasAlerts": false,
   "pricePerPersonMax": 400,
   "bestDeal": {
     "hotel": "ROSE GARDEN PREMIUM 4 *",
-    "pricePerPerson": 561,
-    "date": "28.03.2027",
+    "pricePerPerson": 551,
+    "date": "01.04.2027",
     "url": "https://www.tez-tour.com/hotel.html?id=7003264"
   },
   "targetAlerts": [],
