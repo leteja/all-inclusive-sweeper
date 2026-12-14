@@ -1,12 +1,12 @@
 {
-  "scannedAt": "2026-12-13T07:11:20.496Z",
+  "scannedAt": "2026-12-14T07:16:51.700Z",
   "hotelsScanned": 5,
   "sourcesScanned": [
     "TEZ Tour",
     "JoinUP",
     "Itaka"
   ],
-  "totalFound": 180,
+  "totalFound": 208,
   "hasAlerts": false,
   "pricePerPersonMax": 400,
   "bestDeal": {
