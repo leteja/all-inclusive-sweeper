@@ -1,15 +1,20 @@
 {
-  "scannedAt": "2026-12-18T21:25:23.437Z",
+  "scannedAt": "2026-12-19T20:41:32.263Z",
   "hotelsScanned": 5,
   "sourcesScanned": [
     "TEZ Tour",
     "JoinUP",
     "Itaka"
   ],
-  "totalFound": 0,
+  "totalFound": 247,
   "hasAlerts": false,
   "pricePerPersonMax": 400,
-  "bestDeal": null,
+  "bestDeal": {
+    "hotel": "RAMADA RESORT BY WYNDHAM SIDE 4+ *",
+    "pricePerPerson": 464,
+    "date": "27.03.2027",
+    "url": "https://www.tez-tour.com/hotel.html?id=4118481"
+  },
   "targetAlerts": [],
   "priceDrops": [],
   "compareLinksByHotel": [
