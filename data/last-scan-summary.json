@@ -1,19 +1,19 @@
 {
-  "scannedAt": "2026-12-19T20:41:32.263Z",
+  "scannedAt": "2026-12-20T20:53:13.654Z",
   "hotelsScanned": 5,
   "sourcesScanned": [
     "TEZ Tour",
     "JoinUP",
     "Itaka"
   ],
-  "totalFound": 247,
+  "totalFound": 66,
   "hasAlerts": false,
   "pricePerPersonMax": 400,
   "bestDeal": {
-    "hotel": "RAMADA RESORT BY WYNDHAM SIDE 4+ *",
-    "pricePerPerson": 464,
+    "hotel": "ROSE GARDEN PREMIUM 4 *",
+    "pricePerPerson": 487,
     "date": "27.03.2027",
-    "url": "https://www.tez-tour.com/hotel.html?id=4118481"
+    "url": "https://www.tez-tour.com/hotel.html?id=7003264"
   },
   "targetAlerts": [],
   "priceDrops": [],
